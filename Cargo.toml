@@ -1,0 +1,10 @@
+[package]
+name = "tracer"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tracer-macro = { path = "./tracer-macro" }
+
+[profile.release]
+tracing = false
